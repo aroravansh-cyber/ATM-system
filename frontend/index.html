@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vandini Bank Of India</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div class="container">
+
+    <div class="header">
+        <img src="D:\vansh\Projects\ATM-system\assests\images\logo.png" alt="Logo" class="logo">
+        <h1>Vandini Bank Of India</h1>
+    </div>
+
+    <h2>Login</h2>
+
+    <form>
+        <input type="text" placeholder="Account Number" required>
+
+        <input type="password"
+               placeholder="4-Digit PIN"
+               maxlength="4"
+               pattern="[0-9]{4}"
+               inputmode="numeric"
+               required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p>Don't have an account?</p>
+
+    <button onclick="window.location.href='create_acc.html'">
+    create account
+    </button>
+
+</div>
+
+</div>
+
+</body>
+</html>
